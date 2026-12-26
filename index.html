@@ -3,98 +3,98 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Concepta Classes | Coaching Institute in BKT, Lucknow</title>
-
-<meta name="description" content="Concepta Classes, Bakshi Ka Talab, Lucknow. Quality education for Classes 1 to 12, graduation and competitive examinations. Admissions Open.">
-
-<meta name="theme-color" content="#b91c1c">
-
-<link rel="icon" href="logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Concepta Classes | Quality Education Is Our Aim</title>
+<meta name="description" content="Concepta Classes, Bakshi Ka Talab, Lucknow. Classes 1–12, graduation and competitive examination preparation. Admissions Open.">
+<meta name="theme-color" content="#c8102e">
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
 
 :root{
---red:#b91c1c;
---deep:#7f1d1d;
---white:#ffffff;
---bg:#ffffff;
---soft:#fff5f5;
---card:#ffffff;
---text:#18181b;
---muted:#64748b;
---border:#e5e7eb;
---shadow:0 10px 35px rgba(0,0,0,.07);
+--red:#c8102e;
+--deep:#8e0920;
+--bg:#fff;
+--text:#171717;
+--muted:#666;
+--card:#fff;
+--soft:#fff3f5;
+--line:#e9e9e9;
 }
 
 body.dark{
---bg:#101012;
---soft:#1c1515;
---card:#1d1d20;
---text:#f5f5f5;
---muted:#b4b4bc;
---border:#343434;
---shadow:0 10px 35px rgba(0,0,0,.2);
+--bg:#101010;
+--text:#fff;
+--muted:#aaa;
+--card:#191919;
+--soft:#211317;
+--line:#333;
 }
 
 *{
+box-sizing:border-box;
 margin:0;
 padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
 }
+
+html{scroll-behavior:smooth}
 
 body{
-font-family:Inter,sans-serif;
 background:var(--bg);
 color:var(--text);
+font-family:Inter,Arial,sans-serif;
 line-height:1.7;
-transition:.3s;
+overflow-x:hidden;
+transition:background .3s,color .3s;
 }
 
-h1,h2,h3,h4{
-font-family:Poppins,sans-serif;
-line-height:1.3;
+h1,h2,h3{
+font-family:Outfit,Arial,sans-serif;
+line-height:1.15;
 }
 
-a{
-text-decoration:none;
-color:inherit;
-}
-
-button,input,select,textarea{
-font:inherit;
-}
-
-button{
-cursor:pointer;
-}
-
-img{
-max-width:100%;
-}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+img{max-width:100%}
 
 section{
-padding:85px 6%;
+padding:100px 6%;
 scroll-margin-top:85px;
 }
 
 .container{
-max-width:1200px;
+max-width:1250px;
 margin:auto;
 }
 
-.topbar{
+#progress{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+background:var(--red);
+width:0;
+z-index:9999;
+}
+
+.announcement{
 background:var(--deep);
-color:white;
-padding:9px 5%;
-display:flex;
-justify-content:space-between;
-gap:10px;
+color:#fff;
+overflow:hidden;
+white-space:nowrap;
+padding:10px 0;
 font-size:12px;
-flex-wrap:wrap;
+font-weight:600;
+}
+
+.ticker{
+display:inline-block;
+min-width:200%;
+animation:ticker 30s linear infinite;
+}
+
+@keyframes ticker{
+to{transform:translateX(-50%)}
 }
 
 header{
@@ -102,17 +102,18 @@ position:sticky;
 top:0;
 z-index:1000;
 background:var(--bg);
-border-bottom:1px solid var(--border);
+border-bottom:1px solid var(--line);
+box-shadow:0 4px 20px #00000008;
 }
 
 .navbar{
-max-width:1300px;
+max-width:1400px;
 margin:auto;
 padding:15px 5%;
 display:flex;
 align-items:center;
 justify-content:space-between;
-gap:20px;
+gap:18px;
 }
 
 .brand{
@@ -122,15 +123,14 @@ gap:12px;
 }
 
 .logo{
-width:54px;
-height:54px;
+width:48px;
+height:48px;
 border-radius:50%;
 background:var(--red);
 color:white;
 display:grid;
 place-items:center;
-font-size:23px;
-font-weight:800;
+font-weight:900;
 overflow:hidden;
 }
 
@@ -141,9 +141,9 @@ object-fit:contain;
 }
 
 .brand h3{
-font-size:17px;
-font-weight:800;
+font-size:19px;
 color:var(--red);
+font-weight:900;
 }
 
 .brand small{
@@ -154,159 +154,202 @@ color:var(--muted);
 nav{
 display:flex;
 align-items:center;
-gap:22px;
+gap:20px;
 font-size:13px;
 font-weight:600;
 }
 
-nav a:hover{
-color:var(--red);
-}
+nav a:hover{color:var(--red)}
 
-.controls{
-display:flex;
-gap:10px;
-}
+.controls{display:flex;gap:8px}
 
-.icon-btn{
-background:var(--soft);
-color:var(--text);
-border:1px solid var(--border);
-border-radius:9px;
+.control{
 width:40px;
 height:40px;
+border:1px solid var(--line);
+border-radius:10px;
+background:var(--card);
+color:var(--text);
 }
 
-.menu-btn{
-display:none;
-}
+#menuBtn{display:none}
 
 .btn{
 display:inline-flex;
 align-items:center;
 justify-content:center;
-padding:13px 24px;
-border-radius:8px;
 background:var(--red);
 color:white;
+padding:14px 25px;
 border:1px solid var(--red);
-font-weight:600;
+border-radius:10px;
 font-size:14px;
-transition:.25s;
+font-weight:700;
+transition:transform .25s,box-shadow .25s;
 }
 
 .btn:hover{
-background:var(--deep);
-transform:translateY(-2px);
+transform:translateY(-4px);
+box-shadow:0 12px 35px #c8102e40;
 }
 
-.btn-outline{
+.outline{
 background:transparent;
 color:var(--red);
 }
 
-.btn-outline:hover{
-color:white;
+.hero{
+min-height:85vh;
+display:flex;
+align-items:center;
+position:relative;
+isolation:isolate;
+overflow:hidden;
+background:var(--soft);
 }
 
-.hero{
-background:var(--soft);
-padding:100px 6%;
-position:relative;
-overflow:hidden;
+.orb{
+position:absolute;
+border-radius:50%;
+filter:blur(60px);
+opacity:.16;
+background:var(--red);
+z-index:-1;
+animation:float 9s ease-in-out infinite;
+}
+
+.orb1{
+width:400px;
+height:400px;
+top:-100px;
+right:-100px;
+}
+
+.orb2{
+width:300px;
+height:300px;
+bottom:-100px;
+left:-100px;
+animation-delay:-4s;
+}
+
+@keyframes float{
+50%{transform:translate(40px,60px) scale(1.15)}
 }
 
 .hero-grid{
 display:grid;
 grid-template-columns:1.2fr .8fr;
-gap:50px;
 align-items:center;
+gap:60px;
+width:100%;
 }
 
 .eyebrow{
-color:var(--red);
 font-size:12px;
 font-weight:800;
-letter-spacing:2px;
+letter-spacing:3px;
 text-transform:uppercase;
-margin-bottom:18px;
-}
-
-.badge{
-display:inline-block;
-background:#fee2e2;
-color:#991b1b;
-padding:7px 15px;
-border-radius:30px;
-font-size:12px;
-font-weight:700;
+color:var(--red);
 margin-bottom:20px;
 }
 
+.badge{
+display:inline-flex;
+align-items:center;
+gap:8px;
+background:#c8102e15;
+color:var(--red);
+border-radius:30px;
+padding:8px 16px;
+font-size:12px;
+font-weight:700;
+margin-bottom:25px;
+}
+
+.dot{
+width:8px;
+height:8px;
+border-radius:50%;
+background:var(--red);
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+50%{box-shadow:0 0 0 8px #c8102e20}
+}
+
 .hero h1{
-font-size:clamp(40px,6vw,78px);
-font-weight:800;
-letter-spacing:-2px;
+font-size:clamp(48px,7vw,95px);
+letter-spacing:-3px;
+font-weight:900;
+animation:enter 1s ease both;
 }
 
 .hero h1 span{
+display:block;
 color:var(--red);
 }
 
-.hero h2{
-font-size:21px;
-margin-top:15px;
-}
-
 .hero p{
+max-width:650px;
+font-size:17px;
 color:var(--muted);
-max-width:620px;
-margin:20px 0;
+margin:25px 0;
+animation:enter 1s .15s both;
 }
 
 .actions{
 display:flex;
-flex-wrap:wrap;
 gap:12px;
-margin-top:28px;
+flex-wrap:wrap;
+margin-top:25px;
 }
 
-.hero-card{
+.hero-panel{
+padding:40px;
+border-radius:25px;
 background:var(--card);
-border:1px solid var(--border);
-border-top:5px solid var(--red);
-border-radius:20px;
-padding:35px;
-box-shadow:var(--shadow);
+border:1px solid var(--line);
+box-shadow:0 30px 80px #c8102e15;
+animation:enter 1s .25s both;
 }
 
-.hero-card h3{
-font-size:25px;
-margin-bottom:18px;
+.hero-panel h2{
+font-size:34px;
+margin-bottom:20px;
 }
 
-.hero-card div{
-padding:12px 0;
-border-bottom:1px solid var(--border);
+.feature{
+padding:15px 0;
+border-bottom:1px solid var(--line);
 font-size:14px;
 }
 
-.hero-card div:last-child{
-border:none;
+.feature:before{
+content:"✓";
+color:var(--red);
+font-weight:900;
+margin-right:12px;
+}
+
+@keyframes enter{
+from{opacity:0;transform:translateY(35px)}
+to{opacity:1;transform:translateY(0)}
 }
 
 .quote{
-background:var(--deep);
-color:white;
+background:var(--red);
+color:#fff;
 text-align:center;
-padding:25px 6%;
-font-size:17px;
-font-weight:500;
+padding:30px 6%;
+font-family:Outfit,sans-serif;
+font-size:21px;
 }
 
 .stats{
-padding:40px 6%;
-border-bottom:1px solid var(--border);
+padding:45px 6%;
+border-bottom:1px solid var(--line);
 }
 
 .stats-grid{
@@ -317,13 +360,13 @@ text-align:center;
 }
 
 .stat{
-padding:20px 10px;
+padding:25px 10px;
 }
 
 .stat h2{
+font-size:55px;
+font-weight:900;
 color:var(--red);
-font-size:42px;
-font-weight:800;
 }
 
 .stat p{
@@ -331,122 +374,83 @@ font-size:13px;
 color:var(--muted);
 }
 
-.section-head{
+.heading{
 text-align:center;
 max-width:750px;
-margin:0 auto 45px;
+margin:0 auto 50px;
 }
 
-.section-head h2{
-font-size:clamp(29px,4vw,43px);
-margin-bottom:14px;
+.heading h2{
+font-size:clamp(35px,5vw,55px);
+font-weight:800;
+letter-spacing:-1px;
+margin-bottom:15px;
 }
 
-.section-head p{
-color:var(--muted);
-}
+.heading p{color:var(--muted)}
 
-.section-head h2:after{
-content:"";
-display:block;
-width:55px;
-height:4px;
-background:var(--red);
-margin:17px auto;
-border-radius:10px;
-}
-
-.soft{
-background:var(--soft);
-}
+.soft{background:var(--soft)}
 
 .grid{
 display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:22px;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:24px;
 }
 
 .card{
 background:var(--card);
-border:1px solid var(--border);
-border-radius:14px;
-padding:27px;
-box-shadow:var(--shadow);
-transition:.3s;
+border:1px solid var(--line);
+border-radius:20px;
+padding:30px;
+box-shadow:0 8px 30px #00000005;
+transition:transform .3s,box-shadow .3s,border .3s;
 }
 
 .card:hover{
-transform:translateY(-5px);
+transform:translateY(-8px);
 border-color:var(--red);
+box-shadow:0 20px 45px #c8102e15;
 }
 
 .card h3{
-font-size:19px;
-margin:12px 0;
+font-size:23px;
+margin:15px 0 10px;
 }
 
 .card p{
-color:var(--muted);
 font-size:14px;
+color:var(--muted);
 }
 
-.number{
-display:grid;
-place-items:center;
-width:45px;
-height:45px;
-background:var(--soft);
+.num{
+font-size:30px;
+font-weight:900;
 color:var(--red);
-border-radius:10px;
-font-weight:800;
+font-family:Outfit,sans-serif;
 }
 
-.about-grid{
+.two{
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:35px;
-align-items:center;
-}
-
-.about-text h2{
-font-size:35px;
-margin-bottom:20px;
-}
-
-.about-text p{
-color:var(--muted);
-margin-bottom:16px;
-}
-
-.checklist{
-list-style:none;
-margin-top:20px;
-}
-
-.checklist li{
-padding:8px 0;
-font-size:14px;
-}
-
-.checklist li:before{
-content:"✓";
-color:var(--red);
-font-weight:800;
-margin-right:10px;
-}
-
-.ceo-grid{
-display:grid;
-grid-template-columns:.8fr 1.2fr;
 gap:45px;
 align-items:center;
 }
 
+.copy h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.copy p{
+color:var(--muted);
+margin:15px 0;
+}
+
 .ceo-photo{
-min-height:360px;
-background:var(--soft);
-border:1px solid var(--border);
-border-radius:18px;
+min-height:420px;
+border-radius:25px;
+background:var(--card);
+border:1px solid var(--line);
 display:grid;
 place-items:center;
 overflow:hidden;
@@ -454,75 +458,57 @@ overflow:hidden;
 
 .ceo-photo img{
 width:100%;
-height:100%;
-object-fit:cover;
+height:auto;
+display:block;
 }
 
-.initial-large{
+.initial{
+font-family:Outfit,sans-serif;
 font-size:100px;
-font-weight:800;
 color:var(--red);
-}
-
-.ceo-info h2{
-font-size:38px;
-margin:12px 0;
-}
-
-.ceo-info h3{
-color:var(--red);
-font-size:17px;
-margin-bottom:15px;
-}
-
-.ceo-info p{
-color:var(--muted);
-margin:14px 0;
-}
-
-.tags{
-display:flex;
-flex-wrap:wrap;
-gap:9px;
-margin:20px 0;
+font-weight:900;
 }
 
 .tag{
+display:inline-block;
+padding:7px 13px;
+border-radius:7px;
 background:var(--soft);
 color:var(--red);
-border:1px solid var(--border);
-border-radius:6px;
-padding:7px 12px;
 font-size:12px;
-font-weight:600;
+font-weight:700;
+margin:4px;
 }
 
-.faculty{
-text-align:center;
-}
+.faculty{text-align:center}
 
 .avatar{
 width:85px;
 height:85px;
-border-radius:50%;
-background:var(--red);
+border-radius:25px;
+background:linear-gradient(135deg,var(--red),var(--deep));
 color:white;
-font-size:28px;
-font-weight:800;
 display:grid;
 place-items:center;
-margin:0 auto 18px;
+font-size:30px;
+font-weight:800;
+margin:auto;
+transition:transform .4s;
 }
 
-.faculty h4{
-color:var(--red);
-font-size:13px;
-margin-bottom:12px;
+.faculty:hover .avatar{
+transform:rotate(-8deg) scale(1.08);
 }
 
-.result-grid{
+.role{
+color:var(--red)!important;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.results{
 display:grid;
-grid-template-columns:repeat(2,1fr);
+grid-template-columns:1fr 1fr;
 gap:25px;
 max-width:850px;
 margin:auto;
@@ -531,24 +517,68 @@ margin:auto;
 .result{
 text-align:center;
 border-top:5px solid var(--red);
-padding:35px;
 }
 
 .result h2{
-font-size:65px;
+font-size:75px;
 color:var(--red);
-font-weight:800;
+font-weight:900;
 }
 
-.result h3{
-font-size:22px;
+.gallery{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
 }
 
-.table-wrap{
-overflow-x:auto;
-border:1px solid var(--border);
+.gallery-card{
+border:1px solid var(--line);
+border-radius:18px;
+background:var(--card);
+overflow:hidden;
+}
+
+.gallery-photo{
+height:240px;
+display:grid;
+place-items:center;
+background:var(--soft);
+color:var(--muted);
+font-size:14px;
+overflow:hidden;
+}
+
+.gallery-photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+cursor:zoom-in;
+transition:transform .5s;
+}
+
+.gallery-photo img:hover{
+transform:scale(1.06);
+}
+
+.gallery-card h3{
+font-size:17px;
+padding:20px;
+}
+
+.notice{
+background:var(--card);
+padding:25px;
+border-left:5px solid var(--red);
 border-radius:12px;
+margin-bottom:15px;
 }
+
+.notice p{
+color:var(--muted);
+font-size:14px;
+}
+
+.table-wrap{overflow-x:auto}
 
 table{
 width:100%;
@@ -559,8 +589,8 @@ min-width:450px;
 
 th,td{
 padding:18px;
+border:1px solid var(--line);
 text-align:left;
-border-bottom:1px solid var(--border);
 font-size:14px;
 }
 
@@ -569,71 +599,11 @@ background:var(--red);
 color:white;
 }
 
-.gallery{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-}
-
-.gallery-item{
-background:var(--card);
-border:1px solid var(--border);
-border-radius:12px;
-overflow:hidden;
-}
-
-.gallery-placeholder{
-height:220px;
-background:var(--soft);
-display:grid;
-place-items:center;
-color:var(--muted);
-font-size:13px;
-}
-
-.gallery-item img{
-width:100%;
-height:220px;
-object-fit:cover;
-cursor:zoom-in;
-}
-
-.gallery-item h3{
-padding:15px;
-font-size:15px;
-}
-
-.notice{
-padding:20px;
-border-left:4px solid var(--red);
-background:var(--card);
-border-radius:8px;
-margin-bottom:15px;
-}
-
-.notice h3{
-font-size:17px;
-}
-
-.notice p{
-font-size:14px;
-color:var(--muted);
-margin-top:6px;
-}
-
-.admission-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:35px;
-align-items:start;
-}
-
-.form{
+form{
 padding:30px;
+border:1px solid var(--line);
+border-radius:20px;
 background:var(--card);
-border:1px solid var(--border);
-border-radius:16px;
-box-shadow:var(--shadow);
 }
 
 label{
@@ -645,162 +615,134 @@ margin-bottom:7px;
 
 input,select,textarea{
 width:100%;
-padding:12px;
 background:var(--bg);
 color:var(--text);
-border:1px solid var(--border);
-border-radius:7px;
-outline:none;
+border:1px solid var(--line);
+padding:13px;
+border-radius:9px;
 margin-bottom:17px;
 }
 
 input:focus,select:focus,textarea:focus{
-border-color:var(--red);
+outline:2px solid var(--red);
 }
 
-.form button{
-width:100%;
-}
-
-.form-note{
-font-size:11px;
-color:var(--muted);
-margin-top:12px;
-}
+form .btn{width:100%}
 
 details{
-background:var(--card);
-border:1px solid var(--border);
-border-radius:9px;
-padding:17px 20px;
+border:1px solid var(--line);
+border-radius:12px;
+padding:20px;
 margin-bottom:12px;
+background:var(--card);
 }
 
 summary{
+font-weight:700;
 cursor:pointer;
-font-weight:600;
-font-size:15px;
 }
 
 details p{
-margin-top:12px;
 color:var(--muted);
+margin-top:12px;
 font-size:14px;
-}
-
-.contact-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:30px;
 }
 
 .contact-item{
 padding:15px 0;
-border-bottom:1px solid var(--border);
-}
-
-.contact-item h4{
-color:var(--red);
-font-size:14px;
-margin-bottom:6px;
-}
-
-.contact-item p{
-font-size:14px;
+border-bottom:1px solid var(--line);
 overflow-wrap:anywhere;
+}
+
+.contact-item strong{
+display:block;
+color:var(--red);
+font-size:13px;
 }
 
 iframe{
 width:100%;
-height:400px;
+height:380px;
 border:0;
-border-radius:14px;
+border-radius:18px;
 }
 
 footer{
-background:#18181b;
+background:#141414;
 color:white;
-padding:50px 6% 20px;
+padding:55px 6% 25px;
 }
 
 .footer-grid{
 display:grid;
 grid-template-columns:2fr 1fr 1fr;
-gap:35px;
-}
-
-footer h3{
-font-size:17px;
-margin-bottom:15px;
+gap:30px;
 }
 
 footer p,footer a{
+color:#bbb;
 font-size:13px;
-color:#cbd5e1;
 }
 
 footer a{
 display:block;
-margin:7px 0;
+margin:8px 0;
 }
 
-.footer-bottom{
+footer h3{margin-bottom:15px}
+
+.copyright{
 text-align:center;
-border-top:1px solid #393939;
-padding-top:20px;
+border-top:1px solid #333;
+padding-top:25px;
 margin-top:30px;
-font-size:12px;
-color:#b4b4bc;
 }
 
 .whatsapp{
 position:fixed;
-bottom:22px;
+bottom:20px;
 right:20px;
-background:#15803d;
+background:#16803c;
 color:white;
-padding:13px 19px;
+padding:14px 20px;
 border-radius:40px;
 font-size:13px;
 font-weight:700;
-z-index:999;
-box-shadow:var(--shadow);
+z-index:900;
+box-shadow:0 10px 30px #0003;
 }
 
 .lightbox{
-display:none;
 position:fixed;
 inset:0;
-background:rgba(0,0,0,.92);
-z-index:2000;
+background:#000e;
+display:none;
 align-items:center;
 justify-content:center;
+z-index:3000;
 padding:20px;
 }
 
 .lightbox img{
-max-height:85vh;
 max-width:95vw;
+max-height:85vh;
 object-fit:contain;
 }
 
-.close-lightbox{
+.lightbox button{
 position:absolute;
-top:15px;
+top:20px;
 right:25px;
-color:white;
 background:none;
 border:none;
+color:white;
 font-size:35px;
 }
 
-.reveal{
-animation:fadeUp .7s ease both;
-}
+/* Scroll animations never hide content permanently */
 
-@keyframes fadeUp{
-from{opacity:0;transform:translateY(20px)}
-to{opacity:1;transform:translateY(0)}
+.reveal.in-view{
+animation:enter .8s ease both;
 }
 
 @media(max-width:950px){
@@ -808,128 +750,102 @@ to{opacity:1;transform:translateY(0)}
 nav{
 display:none;
 position:absolute;
-top:85px;
+top:100%;
 left:0;
 right:0;
 background:var(--bg);
 padding:25px;
-border-bottom:1px solid var(--border);
 flex-direction:column;
 align-items:flex-start;
+border-bottom:1px solid var(--line);
 }
 
-nav.open{
-display:flex;
-}
+nav.open{display:flex}
+#menuBtn{display:block}
 
-.menu-btn{
-display:block;
-}
-
-.hero-grid,.about-grid,.ceo-grid,
-.admission-grid,.contact-grid{
+.hero-grid,.two{
 grid-template-columns:1fr;
 }
 
 .grid{
-grid-template-columns:repeat(2,1fr);
+grid-template-columns:repeat(2,minmax(0,1fr));
 }
 
 }
 
 @media(max-width:600px){
 
-section{
-padding:55px 5%;
-}
+section{padding:65px 5%}
 
-.hero{
-padding:60px 5%;
-}
+.hero{min-height:auto}
 
 .hero h1{
-font-size:43px;
+font-size:49px;
+letter-spacing:-2px;
 }
 
-.hero h2{
-font-size:18px;
-}
+.hero-grid{gap:35px}
 
-.brand h3{
-font-size:14px;
-}
+.hero-panel{padding:25px}
 
-.brand small{
-font-size:9px;
-}
+.brand h3{font-size:15px}
+.brand small{font-size:9px}
 
-.logo{
-width:43px;
-height:43px;
-}
+.logo{width:40px;height:40px}
 
 .stats-grid{
-grid-template-columns:repeat(2,1fr);
+grid-template-columns:1fr 1fr;
 }
 
-.stat h2{
-font-size:34px;
-}
+.stat h2{font-size:40px}
 
-.grid,.result-grid,.gallery,
-.footer-grid{
+.grid,.gallery,.results,.footer-grid{
 grid-template-columns:1fr;
 }
 
-.ceo-photo{
-min-height:280px;
-}
+.copy h2{font-size:33px}
 
-.ceo-info h2{
-font-size:30px;
-}
+.ceo-photo{min-height:280px}
 
-.hero-card{
-padding:25px;
-}
+.card{padding:24px}
 
-.form{
-padding:20px;
-}
+form{padding:20px}
 
 }
 
 @media(prefers-reduced-motion:reduce){
-*{
+*,*::before,*::after{
 animation:none!important;
 transition:none!important;
 scroll-behavior:auto!important;
 }
 }
-
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
-<span>Bakshi Ka Talab, Lucknow</span>
-<span>Open: 1:00 PM – 7:00 PM</span>
-<a href="tel:+917525973568">+91 7525973568</a>
+<div id="progress"></div>
+
+<div class="announcement">
+<div class="ticker">
+ADMISSIONS OPEN &nbsp; • &nbsp; 3-DAY DEMO CLASSES &nbsp; • &nbsp; CBSE / ICSE / UP BOARD &nbsp; • &nbsp; CONTACT: 7525973568 &nbsp; • &nbsp;
+ADMISSIONS OPEN &nbsp; • &nbsp; 3-DAY DEMO CLASSES &nbsp; • &nbsp; CBSE / ICSE / UP BOARD &nbsp; • &nbsp; CONTACT: 7525973568 &nbsp; • &nbsp;
+</div>
 </div>
 
 <header>
 <div class="navbar">
 
 <a class="brand" href="#home">
-<div class="logo" id="brandLogo">CC</div>
+<div class="logo" id="logo">CC</div>
 <div>
 <h3>CONCEPTA CLASSES</h3>
 <small>Quality Education Is Our Aim</small>
 </div>
 </a>
 
-<nav id="navigation">
+<nav id="nav">
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#faculty">Faculty</a>
@@ -941,8 +857,8 @@ scroll-behavior:auto!important;
 </nav>
 
 <div class="controls">
-<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
-<button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+<button class="control" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+<button class="control" id="menuBtn" aria-label="Open menu">☰</button>
 </div>
 
 </div>
@@ -951,46 +867,48 @@ scroll-behavior:auto!important;
 <main>
 
 <section class="hero" id="home">
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
 <div class="container hero-grid">
 
-<div class="reveal">
+<div>
 
-<div class="eyebrow">
-Established 2022 · Lucknow
-</div>
+<div class="eyebrow">Established 2022 · Lucknow</div>
 
 <div class="badge">
-● ADMISSIONS OPEN
+<span class="dot"></span>
+ADMISSIONS OPEN
 </div>
 
-<h1>Empowering Minds.<br>
-<span>Shaping Futures.</span></h1>
-
-<h2>Quality Education Is Our Aim.</h2>
+<h1>Learn Today.<span>Lead Tomorrow.</span></h1>
 
 <p>
-Discover a structured learning environment at Concepta Classes,
-offering academic guidance for Classes 1 to 12, graduation
-and competitive examinations.
+Quality Education Is Our Aim. Discover a structured
+learning environment for Classes 1–12, graduation
+and competitive examinations at Concepta Classes.
 </p>
 
 <div class="actions">
-<a class="btn" href="#admission">Apply for Admission →</a>
-<a class="btn btn-outline" href="#admission" onclick="chooseDemo()">Book Demo Class</a>
+<a href="#admission" class="btn">Apply for Admission →</a>
+<a href="#admission" class="btn outline" id="demoBtn">Book Demo</a>
 </div>
 
 </div>
 
-<div class="hero-card reveal">
-<div class="eyebrow">Why Concepta?</div>
-<h3>Learn. Grow. Achieve.</h3>
+<div class="hero-panel">
 
-<div>✓ Experienced academic leadership</div>
-<div>✓ CBSE, ICSE & UP Board</div>
-<div>✓ Hindi & English medium</div>
-<div>✓ Maximum 30 students per batch</div>
-<div>✓ Regular tests and study material</div>
-<div>✓ 3-day demo classes</div>
+<div class="eyebrow">The Concepta Advantage</div>
+
+<h2>Built for Better Learning.</h2>
+
+<div class="feature">Experienced Academic Leadership</div>
+<div class="feature">Maximum 30 Students per Batch</div>
+<div class="feature">Hindi & English Medium</div>
+<div class="feature">CBSE, ICSE & UP Board</div>
+<div class="feature">Regular Tests & Printed Notes</div>
+<div class="feature">3-Day Demo Classes</div>
 
 </div>
 
@@ -1005,13 +923,13 @@ and competitive examinations.
 <div class="container stats-grid">
 
 <div class="stat">
-<h2 class="counter" data-target="1268">1268</h2>
+<h2 class="counter" data-target="1268">1,268</h2>
 <p>Students Taught</p>
 </div>
 
 <div class="stat">
-<h2><span class="counter" data-target="8">8</span>+</h2>
-<p>Years of CEO's Experience</p>
+<h2 class="counter" data-target="8">8</h2>
+<p>Years of CEO Experience</p>
 </div>
 
 <div class="stat">
@@ -1028,45 +946,49 @@ and competitive examinations.
 </section>
 
 <section id="about">
-<div class="container about-grid">
+<div class="container two">
 
-<div class="about-text">
-<div class="eyebrow">About Our Institute</div>
+<div class="copy reveal">
 
-<h2>Education Beyond Textbooks</h2>
+<div class="eyebrow">Who We Are</div>
+
+<h2>Education With Purpose.</h2>
 
 <p>
-Established on 22 November 2022, Concepta Classes is an
-educational institute in Bakshi Ka Talab, Lucknow.
+Concepta Classes was established on 22 November 2022
+in Bakshi Ka Talab, Lucknow.
 </p>
 
 <p>
-Our aim is to strengthen academic foundations through
-conceptual learning, regular assessment and individual
-attention.
+Our mission is to provide quality education through
+conceptual understanding, structured learning,
+regular assessments and individual academic guidance.
 </p>
 
 <p>
-We provide academic support in Hindi and English medium
-for students from primary education to higher studies.
+We support students across different educational
+boards and academic levels.
 </p>
 
-<a href="#courses" class="btn">Explore Programs</a>
+<a class="btn" href="#courses">Explore Courses</a>
 
 </div>
 
-<div class="card">
-<h3>Our Academic Approach</h3>
+<div class="card reveal">
 
-<ul class="checklist">
-<li>Concept-based learning</li>
-<li>Personalised academic guidance</li>
-<li>Regular practice and assessment</li>
-<li>Structured study material</li>
-<li>Board examination preparation</li>
-<li>Special and marathon classes</li>
-<li>Supportive learning environment</li>
-</ul>
+<div class="eyebrow">Our Vision</div>
+
+<h3>Quality Education Is Our Aim.</h3>
+
+<p>
+Building academic confidence, strengthening knowledge
+and encouraging students to achieve their goals.
+</p>
+
+<div class="feature">Conceptual Learning</div>
+<div class="feature">Personalised Guidance</div>
+<div class="feature">Regular Assessment</div>
+<div class="feature">Academic Excellence</div>
 
 </div>
 
@@ -1076,54 +998,45 @@ for students from primary education to higher studies.
 <section class="soft" id="ceo">
 <div class="container">
 
-<div class="section-head">
-<div class="eyebrow">Our Leadership</div>
+<div class="heading reveal">
+<div class="eyebrow">Academic Leadership</div>
 <h2>Meet Our CEO</h2>
 </div>
 
-<div class="ceo-grid">
+<div class="two">
 
-<div class="ceo-photo" id="ceoPhoto">
-<span class="initial-large">AS</span>
+<div class="ceo-photo reveal" id="ceoPhoto">
+<span class="initial">AS</span>
 </div>
 
-<div class="ceo-info">
+<div class="copy reveal">
 
-<div class="eyebrow">Academic Leadership</div>
+<div class="eyebrow">CEO & Senior Academic Mentor</div>
 
 <h2>Anuj Sir</h2>
 
-<h3>CEO & Senior Academic Mentor</h3>
-
-<div class="tags">
 <span class="tag">B.Sc. (Hons.) Agriculture</span>
 <span class="tag">B.Ed.</span>
-<span class="tag">8 Years of Experience</span>
-</div>
+<span class="tag">8 Years Experience</span>
 
 <p>
-Anuj Sir is a dedicated educator with eight years of
-teaching experience in schools and coaching institutes.
+A dedicated educator with eight years of teaching
+experience in schools and coaching institutes.
 His academic approach focuses on conceptual clarity,
-logical thinking and structured learning.
+logical thinking and personalised guidance.
 </p>
 
 <p>
-Through personalised guidance and regular assessment,
-he aims to help students build confidence and achieve
-their academic goals.
-</p>
-
-<p>
-<strong>Specializations:</strong> Mathematics, Physics,
+Specializations include Mathematics, Physics,
 Hindi, Geography, Economics and Civics.
 </p>
 
-<a class="btn btn-outline" href="mailto:anuj20brand2004@gmail.com">
+<a class="btn outline" href="mailto:anuj20brand2004@gmail.com">
 Contact CEO
 </a>
 
 </div>
+
 </div>
 </div>
 </section>
@@ -1131,54 +1044,54 @@ Contact CEO
 <section id="faculty">
 <div class="container">
 
-<div class="section-head">
+<div class="heading reveal">
 <div class="eyebrow">Our Teaching Team</div>
-<h2>Expert Faculty</h2>
-<p>Subject-focused educators committed to academic development.</p>
+<h2>Expert Faculty.</h2>
+<p>Dedicated educators. Subject-focused learning.</p>
 </div>
 
 <div class="grid">
 
-<div class="card faculty">
+<div class="card faculty reveal">
 <div class="avatar">AS</div>
 <h3>Anuj Sir</h3>
-<h4>CEO & Senior Academic Mentor</h4>
+<p class="role">CEO & Academic Mentor</p>
 <p>Mathematics, Physics, Hindi, Geography, Economics & Civics.</p>
 </div>
 
-<div class="card faculty">
+<div class="card faculty reveal">
 <div class="avatar">AY</div>
 <h3>Abhishek Yadav Sir</h3>
-<h4>Science & Computer Faculty</h4>
-<p>Chemistry, Biology and Computer Science with a structured approach to conceptual learning.</p>
+<p class="role">Science & Computer Faculty</p>
+<p>Chemistry, Biology and Computer Science.</p>
 </div>
 
-<div class="card faculty">
+<div class="card faculty reveal">
 <div class="avatar">US</div>
 <h3>Uma Singh Yadav Ma'am</h3>
-<h4>Hindi Language Faculty</h4>
-<p>Focused on grammar, literature, language proficiency and effective expression.</p>
+<p class="role">Hindi Faculty</p>
+<p>Hindi grammar, literature and language development.</p>
 </div>
 
-<div class="card faculty">
+<div class="card faculty reveal">
 <div class="avatar">PS</div>
 <h3>Prashant Sahu Sir</h3>
-<h4>English, History & Computer Faculty</h4>
-<p>Developing communication skills, historical understanding and digital literacy.</p>
+<p class="role">Humanities & Computer Faculty</p>
+<p>English, History and Computer Science.</p>
 </div>
 
-<div class="card faculty">
+<div class="card faculty reveal">
 <div class="avatar">AV</div>
 <h3>Abhishek Verma Sir</h3>
-<h4>Biology Faculty</h4>
-<p>Making biological sciences accessible through clear explanations and academic practice.</p>
+<p class="role">Biology Faculty</p>
+<p>Biological sciences and conceptual learning.</p>
 </div>
 
-<div class="card faculty">
+<div class="card faculty reveal">
 <div class="avatar">VS</div>
 <h3>Vivek Sir</h3>
-<h4>Physics Faculty</h4>
-<p>Focused on physical concepts, numerical problem-solving and analytical understanding.</p>
+<p class="role">Physics Faculty</p>
+<p>Physics concepts and numerical problem-solving.</p>
 </div>
 
 </div>
@@ -1188,81 +1101,80 @@ Contact CEO
 <section class="soft" id="courses">
 <div class="container">
 
-<div class="section-head">
+<div class="heading reveal">
 <div class="eyebrow">Academic Programs</div>
-<h2>Courses We Offer</h2>
-<p>Academic guidance for different stages of education.</p>
+<h2>Find Your Learning Path.</h2>
 </div>
 
 <div class="grid">
 
-<div class="card">
-<div class="number">01</div>
-<h3>Primary Education</h3>
-<p>Classes 1–5. Foundation building, school subjects and regular academic practice.</p>
+<div class="card reveal">
+<div class="num">01</div>
+<h3>Classes 1–5</h3>
+<p>Primary education and foundation building.</p>
 </div>
 
-<div class="card">
-<div class="number">02</div>
-<h3>Middle School</h3>
-<p>Classes 6–8. Conceptual understanding and strengthening subject knowledge.</p>
+<div class="card reveal">
+<div class="num">02</div>
+<h3>Classes 6–8</h3>
+<p>Conceptual understanding and academic development.</p>
 </div>
 
-<div class="card">
-<div class="number">03</div>
-<h3>Secondary Education</h3>
-<p>Classes 9–10. Board-focused preparation, practice tests and revision.</p>
+<div class="card reveal">
+<div class="num">03</div>
+<h3>Classes 9–10</h3>
+<p>Board preparation, regular tests and revision.</p>
 </div>
 
-<div class="card">
-<div class="number">04</div>
-<h3>Senior Secondary</h3>
-<p>Classes 11–12. Subject-focused academic guidance and examination preparation.</p>
+<div class="card reveal">
+<div class="num">04</div>
+<h3>Classes 11–12</h3>
+<p>Subject-focused senior secondary education.</p>
 </div>
 
-<div class="card">
-<div class="number">05</div>
+<div class="card reveal">
+<div class="num">05</div>
 <h3>Graduation</h3>
-<p>Higher education support. Contact the institute for subject and batch availability.</p>
+<p>Higher education academic guidance.</p>
 </div>
 
-<div class="card">
-<div class="number">06</div>
+<div class="card reveal">
+<div class="num">06</div>
 <h3>Competitive Exams</h3>
-<p>Preparation and guidance for selected entrance examinations.</p>
+<p>Entrance examination preparation and practice.</p>
 </div>
 
 </div>
 
-<div class="section-head" style="margin-top:60px">
-<h2>Competitive Examination Programs</h2>
+<div class="heading reveal" style="margin-top:70px">
+<h2>Competitive Programs</h2>
 </div>
 
 <div class="grid">
 
-<div class="card">
+<div class="card reveal">
 <h3>B.Sc. Agriculture</h3>
-<p>Agriculture entrance examination preparation.</p>
+<p>Agriculture entrance preparation.</p>
 </div>
 
-<div class="card">
+<div class="card reveal">
 <h3>B.Sc. Nursing</h3>
-<p>Academic guidance for nursing entrance examinations.</p>
+<p>Nursing entrance preparation.</p>
 </div>
 
-<div class="card">
+<div class="card reveal">
 <h3>Paramedical</h3>
-<p>Preparation for selected paramedical entrance programs.</p>
+<p>Selected paramedical entrance examinations.</p>
 </div>
 
-<div class="card">
+<div class="card reveal">
 <h3>JEECUP</h3>
-<p>UP Polytechnic entrance examination preparation.</p>
+<p>UP Polytechnic entrance preparation.</p>
 </div>
 
-<div class="card">
+<div class="card reveal">
 <h3>UPCATET</h3>
-<p>Uttar Pradesh Combined Agriculture and Technology Entrance Test preparation.</p>
+<p>Agriculture and technology entrance preparation.</p>
 </div>
 
 </div>
@@ -1272,20 +1184,44 @@ Contact CEO
 <section id="facilities">
 <div class="container">
 
-<div class="section-head">
-<div class="eyebrow">Learning Experience</div>
-<h2>Facilities & Features</h2>
+<div class="heading reveal">
+<div class="eyebrow">The Learning Experience</div>
+<h2>More Than a Classroom.</h2>
 </div>
 
 <div class="grid">
 
-<div class="card">
-<div class="number">01</div>
-<h3>Limited Batch Size</h3>
-<p>Maximum 30 students per batch to support individual attention.</p>
+<div class="card reveal">
+<div class="num">01</div>
+<h3>Limited Batches</h3>
+<p>Maximum 30 students per batch.</p>
 </div>
 
-<div class="card">
-<div class="number">02</div>
+<div class="card reveal">
+<div class="num">02</div>
 <h3>Regular Tests</h3>
-<p>Up to two tests per wee
+<p>Up to two tests weekly, depending on schedule.</p>
+</div>
+
+<div class="card reveal">
+<div class="num">03</div>
+<h3>Printed Notes</h3>
+<p>Hardcopy study material for academic support.</p>
+</div>
+
+<div class="card reveal">
+<div class="num">04</div>
+<h3>Projector Learning</h3>
+<p>Visual learning and classroom presentations.</p>
+</div>
+
+<div class="card reveal">
+<div class="num">05</div>
+<h3>Marathon Classes</h3>
+<p>Extended revision and board preparation.</p>
+</div>
+
+<div class="card reveal">
+<div class="num">06</div>
+<h3>Sunday Special</h3>
+<p>Additional academic practice sessions.</p

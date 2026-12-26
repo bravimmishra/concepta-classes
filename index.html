@@ -1,709 +1,910 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Concepta Classes | Bakshi Ka Talab, Lucknow</title>
+<title>Concepta Classes | Coaching Institute in BKT, Lucknow</title>
 
-<meta name="description" content="Concepta Classes, Bakshi Ka Talab, Lucknow. Classes 1 to 12 under the guidance of Anuj Yadav, B.Sc., M.Sc., B.Ed.">
+<meta name="description" content="Concepta Classes, Bakshi Ka Talab, Lucknow. Quality education for Classes 1 to 12, graduation and competitive examinations. Admissions Open.">
 
-<meta name="theme-color" content="#08152e">
+<meta name="theme-color" content="#b91c1c">
+
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
-:root {
-    --navy: #08152e;
-    --gold: #f4bd50;
-    --bg: #f5f7fb;
-    --card: #ffffff;
-    --text: #152238;
-    --muted: #64748b;
-    --border: #e2e8f0;
+:root{
+--red:#b91c1c;
+--deep:#7f1d1d;
+--white:#ffffff;
+--bg:#ffffff;
+--soft:#fff5f5;
+--card:#ffffff;
+--text:#18181b;
+--muted:#64748b;
+--border:#e5e7eb;
+--shadow:0 10px 35px rgba(0,0,0,.07);
 }
 
-body.dark {
-    --bg: #080f1e;
-    --card: #111c30;
-    --text: #f1f5f9;
-    --muted: #a7b5ca;
-    --border: #26354b;
+body.dark{
+--bg:#101012;
+--soft:#1c1515;
+--card:#1d1d20;
+--text:#f5f5f5;
+--muted:#b4b4bc;
+--border:#343434;
+--shadow:0 10px 35px rgba(0,0,0,.2);
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+body{
+font-family:Inter,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.7;
+transition:.3s;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-    transition: background .3s, color .3s;
+h1,h2,h3,h4{
+font-family:Poppins,sans-serif;
+line-height:1.3;
 }
 
-a {
-    text-decoration: none;
+a{
+text-decoration:none;
+color:inherit;
 }
 
-button, input, select, textarea {
-    font: inherit;
+button,input,select,textarea{
+font:inherit;
 }
 
-button {
-    cursor: pointer;
+button{
+cursor:pointer;
 }
 
-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: #08152e;
-    color: white;
-    padding: 16px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-shadow: 0 4px 25px #0002;
+img{
+max-width:100%;
 }
 
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    color: white;
+section{
+padding:85px 6%;
+scroll-margin-top:85px;
 }
 
-.logo {
-    width: 48px;
-    height: 48px;
-    border: 2px solid var(--gold);
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    color: var(--gold);
-    font-size: 29px;
-    font-weight: bold;
+.container{
+max-width:1200px;
+margin:auto;
 }
 
-.brand-name {
-    font-size: 20px;
-    font-weight: bold;
-    letter-spacing: 1px;
+.topbar{
+background:var(--deep);
+color:white;
+padding:9px 5%;
+display:flex;
+justify-content:space-between;
+gap:10px;
+font-size:12px;
+flex-wrap:wrap;
 }
 
-.brand small {
-    display: block;
-    color: #b8c5db;
-    font-size: 10px;
-    letter-spacing: 2px;
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:var(--bg);
+border-bottom:1px solid var(--border);
 }
 
-nav {
-    display: flex;
-    align-items: center;
-    gap: 24px;
+.navbar{
+max-width:1300px;
+margin:auto;
+padding:15px 5%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
 }
 
-nav a {
-    color: #e2e8f0;
-    font-size: 14px;
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
 }
 
-nav a:hover {
-    color: var(--gold);
+.logo{
+width:54px;
+height:54px;
+border-radius:50%;
+background:var(--red);
+color:white;
+display:grid;
+place-items:center;
+font-size:23px;
+font-weight:800;
+overflow:hidden;
 }
 
-.controls {
-    display: flex;
-    gap: 10px;
+.logo img{
+width:100%;
+height:100%;
+object-fit:contain;
 }
 
-.icon-btn {
-    background: #ffffff15;
-    color: white;
-    border: 1px solid #ffffff30;
-    padding: 8px 12px;
-    border-radius: 8px;
+.brand h3{
+font-size:17px;
+font-weight:800;
+color:var(--red);
 }
 
-.menu-btn {
-    display: none;
+.brand small{
+font-size:10px;
+color:var(--muted);
 }
 
-.hero {
-    min-height: 85vh;
-    background:
-        radial-gradient(circle at 90% 20%, #31508a, transparent 40%),
-        linear-gradient(135deg, #071124, #132d58);
-    color: white;
-    display: flex;
-    align-items: center;
-    padding: 90px 8%;
-    position: relative;
-    overflow: hidden;
+nav{
+display:flex;
+align-items:center;
+gap:22px;
+font-size:13px;
+font-weight:600;
 }
 
-.hero-content {
-    max-width: 900px;
-    animation: enter 1s ease;
+nav a:hover{
+color:var(--red);
 }
 
-@keyframes enter {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.controls{
+display:flex;
+gap:10px;
 }
 
-.badge {
-    display: inline-block;
-    border: 1px solid #f4bd5066;
-    background: #f4bd5012;
-    color: var(--gold);
-    padding: 8px 16px;
-    border-radius: 30px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
+.icon-btn{
+background:var(--soft);
+color:var(--text);
+border:1px solid var(--border);
+border-radius:9px;
+width:40px;
+height:40px;
 }
 
-.hero h1 {
-    font-size: clamp(42px, 7vw, 86px);
-    line-height: 1.1;
-    letter-spacing: -2px;
+.menu-btn{
+display:none;
 }
 
-.hero h1 span {
-    color: var(--gold);
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:13px 24px;
+border-radius:8px;
+background:var(--red);
+color:white;
+border:1px solid var(--red);
+font-weight:600;
+font-size:14px;
+transition:.25s;
 }
 
-.hero p {
-    max-width: 650px;
-    color: #cbd5e1;
-    font-size: 18px;
-    margin: 25px 0 35px;
+.btn:hover{
+background:var(--deep);
+transform:translateY(-2px);
 }
 
-.btn {
-    display: inline-block;
-    padding: 14px 25px;
-    border-radius: 9px;
-    font-weight: bold;
-    border: none;
-    transition: .25s;
-    margin: 5px 5px 5px 0;
+.btn-outline{
+background:transparent;
+color:var(--red);
 }
 
-.btn:hover {
-    transform: translateY(-3px);
+.btn-outline:hover{
+color:white;
 }
 
-.primary {
-    background: var(--gold);
-    color: #08152e;
+.hero{
+background:var(--soft);
+padding:100px 6%;
+position:relative;
+overflow:hidden;
 }
 
-.outline {
-    border: 1px solid #ffffff70;
-    color: white;
+.hero-grid{
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:50px;
+align-items:center;
 }
 
-.green {
-    background: #168d50;
-    color: white;
+.eyebrow{
+color:var(--red);
+font-size:12px;
+font-weight:800;
+letter-spacing:2px;
+text-transform:uppercase;
+margin-bottom:18px;
 }
 
-.stats {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    background: #08152e;
-    color: white;
-    padding: 35px 6%;
-    gap: 20px;
+.badge{
+display:inline-block;
+background:#fee2e2;
+color:#991b1b;
+padding:7px 15px;
+border-radius:30px;
+font-size:12px;
+font-weight:700;
+margin-bottom:20px;
 }
 
-.stat {
-    text-align: center;
+.hero h1{
+font-size:clamp(40px,6vw,78px);
+font-weight:800;
+letter-spacing:-2px;
 }
 
-.stat strong {
-    display: block;
-    font-size: 38px;
-    color: var(--gold);
+.hero h1 span{
+color:var(--red);
 }
 
-.stat small {
-    color: #cbd5e1;
+.hero h2{
+font-size:21px;
+margin-top:15px;
 }
 
-section {
-    padding: 85px 7%;
+.hero p{
+color:var(--muted);
+max-width:620px;
+margin:20px 0;
 }
 
-.section-label {
-    color: #b88724;
-    font-weight: bold;
-    text-transform: uppercase;
-    font-size: 12px;
-    letter-spacing: 3px;
-    text-align: center;
+.actions{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:28px;
 }
 
-.heading {
-    font-size: clamp(30px, 4vw, 44px);
-    text-align: center;
-    margin: 10px 0 15px;
-    line-height: 1.2;
+.hero-card{
+background:var(--card);
+border:1px solid var(--border);
+border-top:5px solid var(--red);
+border-radius:20px;
+padding:35px;
+box-shadow:var(--shadow);
 }
 
-.subtitle {
-    color: var(--muted);
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto 45px;
+.hero-card h3{
+font-size:25px;
+margin-bottom:18px;
 }
 
-.teacher {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 50px;
-    max-width: 1100px;
-    margin: auto;
-    align-items: center;
+.hero-card div{
+padding:12px 0;
+border-bottom:1px solid var(--border);
+font-size:14px;
 }
 
-.teacher-photo {
-    min-height: 380px;
-    background: linear-gradient(145deg, #122c54, #08152e);
-    border-radius: 24px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    border: 3px solid var(--gold);
+.hero-card div:last-child{
+border:none;
 }
 
-.avatar {
-    height: 145px;
-    width: 145px;
-    border-radius: 50%;
-    background: #ffffff15;
-    border: 2px solid var(--gold);
-    display: grid;
-    place-items: center;
-    font-size: 60px;
-    color: var(--gold);
-    font-weight: bold;
-    margin-bottom: 20px;
+.quote{
+background:var(--deep);
+color:white;
+text-align:center;
+padding:25px 6%;
+font-size:17px;
+font-weight:500;
 }
 
-.teacher-photo small {
-    color: #cbd5e1;
-    margin-top: 12px;
+.stats{
+padding:40px 6%;
+border-bottom:1px solid var(--border);
 }
 
-.teacher-info h2 {
-    font-size: 38px;
-    line-height: 1.2;
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+text-align:center;
 }
 
-.teacher-info p {
-    color: var(--muted);
-    margin: 18px 0;
+.stat{
+padding:20px 10px;
 }
 
-.qualifications {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 20px 0;
+.stat h2{
+color:var(--red);
+font-size:42px;
+font-weight:800;
 }
 
-.qualification {
-    background: #f4bd5020;
-    color: #b88724;
-    border: 1px solid #f4bd5050;
-    padding: 7px 15px;
-    border-radius: 6px;
-    font-weight: bold;
+.stat p{
+font-size:13px;
+color:var(--muted);
 }
 
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    max-width: 1200px;
-    margin: auto;
+.section-head{
+text-align:center;
+max-width:750px;
+margin:0 auto 45px;
 }
 
-.card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 32px;
-    box-shadow: 0 8px 30px #00000008;
-    transition: .3s;
+.section-head h2{
+font-size:clamp(29px,4vw,43px);
+margin-bottom:14px;
 }
 
-.card:hover {
-    transform: translateY(-7px);
-    border-color: var(--gold);
+.section-head p{
+color:var(--muted);
 }
 
-.card-icon {
-    font-size: 38px;
-    margin-bottom: 15px;
+.section-head h2:after{
+content:"";
+display:block;
+width:55px;
+height:4px;
+background:var(--red);
+margin:17px auto;
+border-radius:10px;
 }
 
-.card h3 {
-    font-size: 22px;
-    margin-bottom: 12px;
+.soft{
+background:var(--soft);
 }
 
-.card p {
-    color: var(--muted);
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
 }
 
-.card ul {
-    padding-left: 20px;
-    margin-top: 15px;
-    color: var(--muted);
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:14px;
+padding:27px;
+box-shadow:var(--shadow);
+transition:.3s;
 }
 
-.subjects {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    max-width: 850px;
-    margin: auto;
+.card:hover{
+transform:translateY(-5px);
+border-color:var(--red);
 }
 
-.subject {
-    background: var(--card);
-    border: 1px solid var(--border);
-    padding: 14px 22px;
-    border-radius: 10px;
-    font-weight: bold;
+.card h3{
+font-size:19px;
+margin:12px 0;
 }
 
-.result-box {
-    background: linear-gradient(135deg, #08152e, #1d3d70);
-    color: white;
-    padding: 45px 25px;
-    border-radius: 24px;
-    text-align: center;
-    max-width: 850px;
-    margin: auto;
+.card p{
+color:var(--muted);
+font-size:14px;
 }
 
-.result-box h2 {
-    font-size: 85px;
-    color: var(--gold);
-    line-height: 1.2;
+.number{
+display:grid;
+place-items:center;
+width:45px;
+height:45px;
+background:var(--soft);
+color:var(--red);
+border-radius:10px;
+font-weight:800;
 }
 
-.result-box p {
-    color: #cbd5e1;
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
 }
 
-.demo-label {
-    display: inline-block;
-    background: #ffffff20;
-    color: white;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 12px;
-    margin: 15px 0;
+.about-text h2{
+font-size:35px;
+margin-bottom:20px;
 }
 
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    max-width: 1100px;
-    margin: auto;
+.about-text p{
+color:var(--muted);
+margin-bottom:16px;
 }
 
-.gallery-item {
-    border-radius: 18px;
-    overflow: hidden;
-    background: var(--card);
-    border: 1px solid var(--border);
+.checklist{
+list-style:none;
+margin-top:20px;
 }
 
-.gallery-art {
-    height: 230px;
-    background: linear-gradient(135deg, #122d55, #315587);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-align: center;
+.checklist li{
+padding:8px 0;
+font-size:14px;
 }
 
-.gallery-art span {
-    font-size: 65px;
+.checklist li:before{
+content:"✓";
+color:var(--red);
+font-weight:800;
+margin-right:10px;
 }
 
-.gallery-art strong {
-    color: var(--gold);
-    font-size: 20px;
+.ceo-grid{
+display:grid;
+grid-template-columns:.8fr 1.2fr;
+gap:45px;
+align-items:center;
 }
 
-.gallery-item p {
-    padding: 15px;
-    color: var(--muted);
-    font-size: 14px;
+.ceo-photo{
+min-height:360px;
+background:var(--soft);
+border:1px solid var(--border);
+border-radius:18px;
+display:grid;
+place-items:center;
+overflow:hidden;
 }
 
-.timing-box {
-    max-width: 750px;
-    margin: auto;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 40px;
-    text-align: center;
+.ceo-photo img{
+width:100%;
+height:100%;
+object-fit:cover;
 }
 
-.timing-box h3 {
-    font-size: 35px;
-    color: #b88724;
+.initial-large{
+font-size:100px;
+font-weight:800;
+color:var(--red);
 }
 
-.admission {
-    background: linear-gradient(135deg, #08152e, #163665);
-    color: white;
+.ceo-info h2{
+font-size:38px;
+margin:12px 0;
 }
 
-.admission .subtitle {
-    color: #cbd5e1;
+.ceo-info h3{
+color:var(--red);
+font-size:17px;
+margin-bottom:15px;
 }
 
-form {
-    max-width: 700px;
-    margin: auto;
-    background: #ffffff0d;
-    padding: 35px;
-    border: 1px solid #ffffff25;
-    border-radius: 20px;
+.ceo-info p{
+color:var(--muted);
+margin:14px 0;
 }
 
-form label {
-    display: block;
-    margin-bottom: 7px;
-    font-size: 14px;
+.tags{
+display:flex;
+flex-wrap:wrap;
+gap:9px;
+margin:20px 0;
 }
 
-form input,
-form select,
-form textarea {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid #ffffff30;
-    border-radius: 8px;
-    margin-bottom: 20px;
-    background: #ffffff;
-    color: #152238;
+.tag{
+background:var(--soft);
+color:var(--red);
+border:1px solid var(--border);
+border-radius:6px;
+padding:7px 12px;
+font-size:12px;
+font-weight:600;
 }
 
-form textarea {
-    min-height: 100px;
-    resize: vertical;
+.faculty{
+text-align:center;
 }
 
-form button {
-    width: 100%;
+.avatar{
+width:85px;
+height:85px;
+border-radius:50%;
+background:var(--red);
+color:white;
+font-size:28px;
+font-weight:800;
+display:grid;
+place-items:center;
+margin:0 auto 18px;
 }
 
-.form-note {
-    color: #cbd5e1;
-    font-size: 12px;
-    margin-top: 15px;
-    text-align: center;
+.faculty h4{
+color:var(--red);
+font-size:13px;
+margin-bottom:12px;
 }
 
-.faq {
-    max-width: 850px;
-    margin: auto;
+.result-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+max-width:850px;
+margin:auto;
 }
 
-details {
-    background: var(--card);
-    border: 1px solid var(--border);
-    padding: 20px;
-    border-radius: 12px;
-    margin-bottom: 12px;
+.result{
+text-align:center;
+border-top:5px solid var(--red);
+padding:35px;
 }
 
-summary {
-    font-weight: bold;
-    cursor: pointer;
+.result h2{
+font-size:65px;
+color:var(--red);
+font-weight:800;
 }
 
-details p {
-    color: var(--muted);
-    margin-top: 15px;
+.result h3{
+font-size:22px;
 }
 
-.contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    max-width: 1100px;
-    margin: auto;
+.table-wrap{
+overflow-x:auto;
+border:1px solid var(--border);
+border-radius:12px;
 }
 
-.contact-info {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 30px;
-    overflow-wrap: anywhere;
+table{
+width:100%;
+border-collapse:collapse;
+background:var(--card);
+min-width:450px;
 }
 
-.contact-info h3 {
-    margin-bottom: 15px;
+th,td{
+padding:18px;
+text-align:left;
+border-bottom:1px solid var(--border);
+font-size:14px;
 }
 
-.contact-info p {
-    color: var(--muted);
-    margin-bottom: 20px;
+th{
+background:var(--red);
+color:white;
 }
 
-.contact-info a:not(.btn) {
-    color: var(--text);
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
 }
 
-iframe {
-    width: 100%;
-    min-height: 380px;
-    border: none;
-    border-radius: 18px;
+.gallery-item{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:12px;
+overflow:hidden;
 }
 
-footer {
-    background: #050c18;
-    color: #a8b5c9;
-    padding: 50px 7% 25px;
-    text-align: center;
+.gallery-placeholder{
+height:220px;
+background:var(--soft);
+display:grid;
+place-items:center;
+color:var(--muted);
+font-size:13px;
 }
 
-footer h2 {
-    color: var(--gold);
-    margin-bottom: 12px;
+.gallery-item img{
+width:100%;
+height:220px;
+object-fit:cover;
+cursor:zoom-in;
 }
 
-footer hr {
-    border: none;
-    border-top: 1px solid #ffffff15;
-    margin: 25px 0;
+.gallery-item h3{
+padding:15px;
+font-size:15px;
 }
 
-footer small {
-    color: #94a3b8;
+.notice{
+padding:20px;
+border-left:4px solid var(--red);
+background:var(--card);
+border-radius:8px;
+margin-bottom:15px;
 }
 
-.whatsapp-float {
-    position: fixed;
-    bottom: 22px;
-    right: 22px;
-    z-index: 999;
-    background: #168d50;
-    color: white;
-    padding: 13px 20px;
-    border-radius: 40px;
-    box-shadow: 0 5px 25px #0004;
-    font-weight: bold;
+.notice h3{
+font-size:17px;
 }
 
-@media(max-width: 900px) {
+.notice p{
+font-size:14px;
+color:var(--muted);
+margin-top:6px;
+}
+
+.admission-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:start;
+}
+
+.form{
+padding:30px;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;
+box-shadow:var(--shadow);
+}
+
+label{
+display:block;
+font-size:13px;
+font-weight:600;
+margin-bottom:7px;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+background:var(--bg);
+color:var(--text);
+border:1px solid var(--border);
+border-radius:7px;
+outline:none;
+margin-bottom:17px;
+}
+
+input:focus,select:focus,textarea:focus{
+border-color:var(--red);
+}
+
+.form button{
+width:100%;
+}
+
+.form-note{
+font-size:11px;
+color:var(--muted);
+margin-top:12px;
+}
+
+details{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:9px;
+padding:17px 20px;
+margin-bottom:12px;
+}
+
+summary{
+cursor:pointer;
+font-weight:600;
+font-size:15px;
+}
+
+details p{
+margin-top:12px;
+color:var(--muted);
+font-size:14px;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.contact-item{
+padding:15px 0;
+border-bottom:1px solid var(--border);
+}
+
+.contact-item h4{
+color:var(--red);
+font-size:14px;
+margin-bottom:6px;
+}
+
+.contact-item p{
+font-size:14px;
+overflow-wrap:anywhere;
+}
+
+iframe{
+width:100%;
+height:400px;
+border:0;
+border-radius:14px;
+}
+
+footer{
+background:#18181b;
+color:white;
+padding:50px 6% 20px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:35px;
+}
+
+footer h3{
+font-size:17px;
+margin-bottom:15px;
+}
+
+footer p,footer a{
+font-size:13px;
+color:#cbd5e1;
+}
+
+footer a{
+display:block;
+margin:7px 0;
+}
+
+.footer-bottom{
+text-align:center;
+border-top:1px solid #393939;
+padding-top:20px;
+margin-top:30px;
+font-size:12px;
+color:#b4b4bc;
+}
 
-    .menu-btn {
-        display: block;
-    }
+.whatsapp{
+position:fixed;
+bottom:22px;
+right:20px;
+background:#15803d;
+color:white;
+padding:13px 19px;
+border-radius:40px;
+font-size:13px;
+font-weight:700;
+z-index:999;
+box-shadow:var(--shadow);
+}
+
+.lightbox{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.92);
+z-index:2000;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+.lightbox img{
+max-height:85vh;
+max-width:95vw;
+object-fit:contain;
+}
+
+.close-lightbox{
+position:absolute;
+top:15px;
+right:25px;
+color:white;
+background:none;
+border:none;
+font-size:35px;
+}
+
+.reveal{
+animation:fadeUp .7s ease both;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:950px){
+
+nav{
+display:none;
+position:absolute;
+top:85px;
+left:0;
+right:0;
+background:var(--bg);
+padding:25px;
+border-bottom:1px solid var(--border);
+flex-direction:column;
+align-items:flex-start;
+}
+
+nav.open{
+display:flex;
+}
+
+.menu-btn{
+display:block;
+}
+
+.hero-grid,.about-grid,.ceo-grid,
+.admission-grid,.contact-grid{
+grid-template-columns:1fr;
+}
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+section{
+padding:55px 5%;
+}
+
+.hero{
+padding:60px 5%;
+}
 
-    nav {
-        display: none;
-        position: absolute;
-        top: 80px;
-        left: 0;
-        right: 0;
-        background: #08152e;
-        flex-direction: column;
-        padding: 25px;
-    }
+.hero h1{
+font-size:43px;
+}
+
+.hero h2{
+font-size:18px;
+}
 
-    nav.open {
-        display: flex;
-    }
+.brand h3{
+font-size:14px;
+}
 
-    .teacher,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
+.brand small{
+font-size:9px;
+}
 
-    .cards,
-    .gallery {
-        grid-template-columns: 1fr;
-    }
+.logo{
+width:43px;
+height:43px;
+}
 
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.stats-grid{
+grid-template-columns:repeat(2,1fr);
+}
 
-    section {
-        padding: 60px 6%;
-    }
+.stat h2{
+font-size:34px;
+}
 
-    .hero {
-        min-height: 75vh;
-    }
+.grid,.result-grid,.gallery,
+.footer-grid{
+grid-template-columns:1fr;
+}
 
-    .brand-name {
-        font-size: 15px;
-    }
+.ceo-photo{
+min-height:280px;
+}
 
-    .brand small {
-        font-size: 9px;
-    }
+.ceo-info h2{
+font-size:30px;
+}
 
-    .logo {
-        width: 38px;
-        height: 38px;
-        font-size: 23px;
-    }
+.hero-card{
+padding:25px;
+}
 
-    form {
-        padding: 22px;
-    }
+.form{
+padding:20px;
 }
 
-@media(prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
+}
 
-    *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-    }
+@media(prefers-reduced-motion:reduce){
+*{
+animation:none!important;
+transition:none!important;
+scroll-behavior:auto!important;
+}
 }
 
 </style>
@@ -711,717 +912,380 @@ footer small {
 
 <body>
 
+<div class="topbar">
+<span>Bakshi Ka Talab, Lucknow</span>
+<span>Open: 1:00 PM – 7:00 PM</span>
+<a href="tel:+917525973568">+91 7525973568</a>
+</div>
+
 <header>
+<div class="navbar">
 
-<a href="#home" class="brand">
-
-    <div class="logo">C</div>
-
-    <div>
-        <div class="brand-name">CONCEPTA CLASSES</div>
-        <small>ESTABLISHED 2024</small>
-    </div>
-
+<a class="brand" href="#home">
+<div class="logo" id="brandLogo">CC</div>
+<div>
+<h3>CONCEPTA CLASSES</h3>
+<small>Quality Education Is Our Aim</small>
+</div>
 </a>
 
 <nav id="navigation">
-    <a href="#home">Home</a>
-    <a href="#about">About Us</a>
-    <a href="#courses">Courses</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#admission">Admission</a>
-    <a href="#contact">Contact</a>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#faculty">Faculty</a>
+<a href="#courses">Courses</a>
+<a href="#results">Results</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+<a href="#admission" class="btn">Admission</a>
 </nav>
 
 <div class="controls">
-    <button class="icon-btn" id="themeButton"
-    onclick="toggleTheme()" aria-label="Change colour theme">☾</button>
-
-    <button class="icon-btn menu-btn"
-    onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
 </div>
 
+</div>
 </header>
 
+<main>
 
-<div class="hero" id="home">
+<section class="hero" id="home">
+<div class="container hero-grid">
 
-<div class="hero-content">
+<div class="reveal">
 
-    <div class="badge">
-        EST. 2024 • BAKSHI KA TALAB, LUCKNOW
-    </div>
+<div class="eyebrow">
+Established 2022 · Lucknow
+</div>
 
-    <h1>
-        Where Concepts<br>
-        Become <span>Confidence.</span>
-    </h1>
+<div class="badge">
+● ADMISSIONS OPEN
+</div>
 
-    <p>
-        Empowering young minds through meaningful education,
-        strong academic foundations and dedicated guidance.
-        Discover a better way to learn at Concepta Classes.
-    </p>
+<h1>Empowering Minds.<br>
+<span>Shaping Futures.</span></h1>
 
-    <a href="#admission" class="btn primary">
-        Admission Enquiry →
-    </a>
+<h2>Quality Education Is Our Aim.</h2>
 
-    <a href="#courses" class="btn outline">
-        Explore Courses
-    </a>
+<p>
+Discover a structured learning environment at Concepta Classes,
+offering academic guidance for Classes 1 to 12, graduation
+and competitive examinations.
+</p>
 
+<div class="actions">
+<a class="btn" href="#admission">Apply for Admission →</a>
+<a class="btn btn-outline" href="#admission" onclick="chooseDemo()">Book Demo Class</a>
 </div>
 
 </div>
 
+<div class="hero-card reveal">
+<div class="eyebrow">Why Concepta?</div>
+<h3>Learn. Grow. Achieve.</h3>
 
-<div class="stats">
-
-    <div class="stat">
-        <strong class="counter" data-target="10" data-suffix="+">10+</strong>
-        <small>Years of Teaching Experience</small>
-    </div>
-
-    <div class="stat">
-        <strong>1–12</strong>
-        <small>Classes Covered</small>
-    </div>
-
-    <div class="stat">
-        <strong>2024</strong>
-        <small>Established</small>
-    </div>
-
-    <div class="stat">
-        <strong class="counter" data-target="3" data-suffix="">3</strong>
-        <small>Academic Qualifications</small>
-    </div>
+<div>✓ Experienced academic leadership</div>
+<div>✓ CBSE, ICSE & UP Board</div>
+<div>✓ Hindi & English medium</div>
+<div>✓ Maximum 30 students per batch</div>
+<div>✓ Regular tests and study material</div>
+<div>✓ 3-day demo classes</div>
 
 </div>
 
+</div>
+</section>
+
+<div class="quote">
+“Arise! Awake! And stop not until the goal is reached.”
+</div>
+
+<section class="stats">
+<div class="container stats-grid">
+
+<div class="stat">
+<h2 class="counter" data-target="1268">1268</h2>
+<p>Students Taught</p>
+</div>
+
+<div class="stat">
+<h2><span class="counter" data-target="8">8</span>+</h2>
+<p>Years of CEO's Experience</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="6">6</h2>
+<p>Faculty Members</p>
+</div>
+
+<div class="stat">
+<h2>2022</h2>
+<p>Established</p>
+</div>
+
+</div>
+</section>
 
 <section id="about">
+<div class="container about-grid">
 
-<div class="section-label">Meet Your Educator</div>
+<div class="about-text">
+<div class="eyebrow">About Our Institute</div>
 
-<h2 class="heading">Experience. Knowledge. Dedication.</h2>
+<h2>Education Beyond Textbooks</h2>
 
-<p class="subtitle">
-    Dedicated to helping students understand, improve and succeed.
+<p>
+Established on 22 November 2022, Concepta Classes is an
+educational institute in Bakshi Ka Talab, Lucknow.
 </p>
 
-<div class="teacher">
-
-    <div class="teacher-photo">
-
-        <div class="avatar">AY</div>
-
-        <h2>Mr. Anuj Yadav</h2>
-
-        <p>Educator & Subject Specialist</p>
-
-        <small>Profile photo placeholder</small>
-
-    </div>
-
-    <div class="teacher-info">
-
-        <div class="section-label" style="text-align:left">
-            Your Academic Mentor
-        </div>
-
-        <h2>Mr. Anuj Yadav</h2>
-
-        <div class="qualifications">
-
-            <span class="qualification">B.Sc.</span>
-            <span class="qualification">M.Sc.</span>
-            <span class="qualification">B.Ed.</span>
-
-        </div>
-
-        <p>
-            With a decade of teaching experience, Mr. Anuj Yadav
-            is a dedicated educator committed to making education
-            meaningful, accessible and concept-driven.
-        </p>
-
-        <p>
-            Specializing in Mathematics and Science, he focuses on
-            simplifying complex topics, strengthening academic
-            foundations and developing confidence among students.
-        </p>
-
-        <p>
-            His educational vision extends beyond textbooks,
-            encouraging curiosity, logical thinking, discipline
-            and continuous academic growth.
-        </p>
-
-        <a href="tel:+917525973568" class="btn primary">
-            Contact Anuj Sir
-        </a>
-
-    </div>
-
-</div>
-
-</section>
-
-
-<section id="courses">
-
-<div class="section-label">Academic Programmes</div>
-
-<h2 class="heading">Learning for Every Stage</h2>
-
-<p class="subtitle">
-    Academic guidance for students from Class 1 to Class 12.
+<p>
+Our aim is to strengthen academic foundations through
+conceptual learning, regular assessment and individual
+attention.
 </p>
 
-<div class="cards">
-
-    <div class="card">
-
-        <div class="card-icon">📚</div>
-
-        <h3>Classes 1st – 5th</h3>
-
-        <p>Building strong foundations and developing an interest in learning.</p>
-
-        <ul>
-            <li>Mathematics</li>
-            <li>English & Hindi</li>
-            <li>Environmental Studies</li>
-            <li>Common school subjects</li>
-        </ul>
-
-    </div>
-
-    <div class="card">
-
-        <div class="card-icon">🔬</div>
-
-        <h3>Classes 6th – 8th</h3>
-
-        <p>Developing conceptual understanding and academic confidence.</p>
-
-        <ul>
-            <li>Mathematics</li>
-            <li>Science</li>
-            <li>English & Hindi</li>
-            <li>Common school subjects</li>
-        </ul>
-
-    </div>
-
-    <div class="card">
-
-        <div class="card-icon">🎓</div>
-
-        <h3>Classes 9th – 12th</h3>
-
-        <p>Focused academic guidance and subject understanding.</p>
-
-        <ul>
-            <li>Mathematics</li>
-            <li>Science</li>
-            <li>English & Hindi</li>
-            <li>Contact for subject availability</li>
-        </ul>
-
-    </div>
-
-</div>
-
-</section>
-
-
-<section>
-
-<div class="section-label">Subjects</div>
-
-<h2 class="heading">Explore What We Teach</h2>
-
-<p class="subtitle">
-    Subject availability may vary according to class and curriculum.
+<p>
+We provide academic support in Hindi and English medium
+for students from primary education to higher studies.
 </p>
 
-<div class="subjects">
-
-    <div class="subject">📐 Mathematics</div>
-    <div class="subject">🔬 Science</div>
-    <div class="subject">📖 English</div>
-    <div class="subject">✍ Hindi</div>
-    <div class="subject">🌍 Social Studies</div>
-    <div class="subject">📚 Other Common Subjects</div>
+<a href="#courses" class="btn">Explore Programs</a>
 
 </div>
 
+<div class="card">
+<h3>Our Academic Approach</h3>
+
+<ul class="checklist">
+<li>Concept-based learning</li>
+<li>Personalised academic guidance</li>
+<li>Regular practice and assessment</li>
+<li>Structured study material</li>
+<li>Board examination preparation</li>
+<li>Special and marathon classes</li>
+<li>Supportive learning environment</li>
+</ul>
+
+</div>
+
+</div>
 </section>
 
+<section class="soft" id="ceo">
+<div class="container">
 
-<section>
+<div class="section-head">
+<div class="eyebrow">Our Leadership</div>
+<h2>Meet Our CEO</h2>
+</div>
 
-<div class="section-label">Our Philosophy</div>
+<div class="ceo-grid">
 
-<h2 class="heading">Beyond Traditional Learning</h2>
+<div class="ceo-photo" id="ceoPhoto">
+<span class="initial-large">AS</span>
+</div>
 
-<p class="subtitle">
-    Building knowledge, confidence and a positive approach to education.
+<div class="ceo-info">
+
+<div class="eyebrow">Academic Leadership</div>
+
+<h2>Anuj Sir</h2>
+
+<h3>CEO & Senior Academic Mentor</h3>
+
+<div class="tags">
+<span class="tag">B.Sc. (Hons.) Agriculture</span>
+<span class="tag">B.Ed.</span>
+<span class="tag">8 Years of Experience</span>
+</div>
+
+<p>
+Anuj Sir is a dedicated educator with eight years of
+teaching experience in schools and coaching institutes.
+His academic approach focuses on conceptual clarity,
+logical thinking and structured learning.
 </p>
 
-<div class="cards">
-
-    <div class="card">
-        <div class="card-icon">💡</div>
-        <h3>Concept-Based Learning</h3>
-        <p>Understand the logic behind every topic rather than simply memorising answers.</p>
-    </div>
-
-    <div class="card">
-        <div class="card-icon">🎯</div>
-        <h3>Academic Growth</h3>
-        <p>Develop problem-solving abilities and improve through consistent practice.</p>
-    </div>
-
-    <div class="card">
-        <div class="card-icon">🤝</div>
-        <h3>Dedicated Guidance</h3>
-        <p>Encouraging students to overcome academic challenges with confidence.</p>
-    </div>
-
-</div>
-
-</section>
-
-
-<section>
-
-<div class="section-label">Achievement Showcase</div>
-
-<h2 class="heading">Celebrating Academic Excellence</h2>
-
-<div class="result-box">
-
-    <div class="demo-label">DEMO RESULT — NOT VERIFIED</div>
-
-    <h2>92%</h2>
-
-    <h3>Sample Achievement Display</h3>
-
-    <p>
-        This is an illustrative result. Verified student achievements
-        will be added here when available.
-    </p>
-
-</div>
-
-</section>
-
-
-<section id="gallery">
-
-<div class="section-label">Our Gallery</div>
-
-<h2 class="heading">Explore Concepta Classes</h2>
-
-<p class="subtitle">
-    Illustrative previews. Actual institute photographs will be added soon.
+<p>
+Through personalised guidance and regular assessment,
+he aims to help students build confidence and achieve
+their academic goals.
 </p>
 
-<div class="gallery">
-
-    <div class="gallery-item">
-
-        <div class="gallery-art">
-            <span>🏫</span>
-            <strong>CONCEPTA CLASSES</strong>
-            <small>Established 2024</small>
-        </div>
-
-        <p>Institute branding preview — Demo</p>
-
-    </div>
-
-    <div class="gallery-item">
-
-        <div class="gallery-art">
-            <span>📝</span>
-            <strong>Learning Environment</strong>
-        </div>
-
-        <p>Classroom illustration — Demo</p>
-
-    </div>
-
-    <div class="gallery-item">
-
-        <div class="gallery-art">
-            <span>📚</span>
-            <strong>Knowledge & Growth</strong>
-        </div>
-
-        <p>Academic environment illustration — Demo</p>
-
-    </div>
-
-</div>
-
-</section>
-
-
-<section>
-
-<div class="section-label">Batch Schedule</div>
-
-<h2 class="heading">Our Class Timings</h2>
-
-<div class="timing-box">
-
-    <div style="font-size:45px">🕒</div>
-
-    <h3>2:00 PM – 5:00 PM</h3>
-
-    <p>Contact us for class-wise batch availability.</p>
-
-    <a href="https://wa.me/917525973568" class="btn primary">
-        Enquire About Batches
-    </a>
-
-</div>
-
-</section>
-
-
-<section class="admission" id="admission">
-
-<div class="section-label">Begin Your Journey</div>
-
-<h2 class="heading">Admission Enquiry</h2>
-
-<p class="subtitle">
-    Fill in the details below to connect with Concepta Classes.
+<p>
+<strong>Specializations:</strong> Mathematics, Physics,
+Hindi, Geography, Economics and Civics.
 </p>
 
-<form id="admissionForm">
-
-    <label for="student">Student Name</label>
-
-    <input type="text" id="student"
-    placeholder="Enter student's full name" required>
-
-    <label for="studentClass">Select Class</label>
-
-    <select id="studentClass" required>
-
-        <option value="">Select your class</option>
-        <option>Class 1</option>
-        <option>Class 2</option>
-        <option>Class 3</option>
-        <option>Class 4</option>
-        <option>Class 5</option>
-        <option>Class 6</option>
-        <option>Class 7</option>
-        <option>Class 8</option>
-        <option>Class 9</option>
-        <option>Class 10</option>
-        <option>Class 11</option>
-        <option>Class 12</option>
-
-    </select>
-
-    <label for="phone">Parent / Guardian Contact Number</label>
-
-    <input type="tel" id="phone"
-    placeholder="Enter mobile number"
-    pattern="[0-9]{10}" required>
-
-    <label for="subject">Interested Subjects</label>
-
-    <input type="text" id="subject"
-    placeholder="Mathematics, Science, All Subjects">
-
-    <label for="message">Additional Message</label>
-
-    <textarea id="message"
-    placeholder="Any questions about admission?"></textarea>
-
-    <button type="submit" class="btn green">
-        Send Enquiry via WhatsApp →
-    </button>
-
-    <p class="form-note">
-        Your details are not stored on this website.
-        WhatsApp will open with your enquiry for you to review and send.
-        Please obtain parent or guardian permission before sharing details.
-    </p>
-
-</form>
-
-</section>
-
-
-<section>
-
-<div class="section-label">Need Help?</div>
-
-<h2 class="heading">Frequently Asked Questions</h2>
-
-<div class="faq">
-
-    <details>
-        <summary>Which classes are available?</summary>
-        <p>Concepta Classes provides academic guidance for students from Class 1 to Class 12.</p>
-    </details>
-
-    <details>
-        <summary>Who is the teacher at Concepta Classes?</summary>
-        <p>Mr. Anuj Yadav, holding B.Sc., M.Sc. and B.Ed. qualifications with 10 years of teaching experience.</p>
-    </details>
-
-    <details>
-        <summary>Which subjects are taught?</summary>
-        <p>Mathematics, Science, Hindi, English and other common academic subjects. Contact us for class-specific availability.</p>
-    </details>
-
-    <details>
-        <summary>What are the batch timings?</summary>
-        <p>Batch timings are between 2:00 PM and 5:00 PM. Please contact us for individual batch details.</p>
-    </details>
-
-    <details>
-        <summary>What is the monthly fee?</summary>
-        <p>Please contact Concepta Classes directly for the applicable fee structure.</p>
-    </details>
-
-    <details>
-        <summary>How can I enquire about admission?</summary>
-        <p>Complete the admission enquiry form or contact us directly through phone or WhatsApp.</p>
-    </details>
-
-</div>
-
-</section>
-
-
-<section id="contact">
-
-<div class="section-label">Get In Touch</div>
-
-<h2 class="heading">Visit Concepta Classes</h2>
-
-<p class="subtitle">
-    We look forward to connecting with students and parents.
-</p>
-
-<div class="contact-grid">
-
-    <div class="contact-info">
-
-        <h3>📍 Our Location</h3>
-
-        <p>
-            Concepta Classes,<br>
-            Near Chandrika Devi Road,<br>
-            Bakshi Ka Talab, Lucknow,<br>
-            Uttar Pradesh – 226201
-        </p>
-
-        <h3>📞 Contact Number</h3>
-
-        <p>
-            <a href="tel:+917525973568">
-                +91 75259 73568
-            </a>
-        </p>
-
-        <h3>✉ Email Address</h3>
-
-        <p>
-            <a href="mailto:anujyadav2003@gmail.com">
-                anujyadav2003@gmail.com
-            </a>
-        </p>
-
-        <a href="tel:+917525973568" class="btn primary">
-            Call Now
-        </a>
-
-        <a href="https://wa.me/917525973568" class="btn green">
-            WhatsApp
-        </a>
-
-        <a href="https://www.google.com/maps/search/?api=1&query=Concepta+Classes+Bakshi+Ka+Talab+Lucknow"
-        target="_blank" rel="noopener" class="btn primary">
-            Get Directions
-        </a>
-
-    </div>
-
-    <iframe
-        title="Concepta Classes location map"
-        src="https://maps.google.com/maps?q=Concepta%20Classes%20Bakshi%20Ka%20Talab%20Lucknow&output=embed"
-        loading="lazy"
-        allowfullscreen>
-    </iframe>
-
-</div>
-
-</section>
-
-
-<footer>
-
-    <h2>CONCEPTA CLASSES</h2>
-
-    <p>Where Concepts Become Confidence.</p>
-
-    <p>Established 2024 • Bakshi Ka Talab, Lucknow</p>
-
-    <hr>
-
-    <p>© 2026 Concepta Classes. All Rights Reserved.</p>
-
-    <small>Designed & Developed by Adarsh Mishra</small>
-
-</footer>
-
-
-<a class="whatsapp-float"
-href="https://wa.me/917525973568?text=Hello%20Sir%2C%20I%20want%20to%20enquire%20about%20Concepta%20Classes."
-target="_blank" rel="noopener">
-
-    💬 WhatsApp
-
+<a class="btn btn-outline" href="mailto:anuj20brand2004@gmail.com">
+Contact CEO
 </a>
 
+</div>
+</div>
+</div>
+</section>
 
-<script>
+<section id="faculty">
+<div class="container">
 
-function toggleTheme() {
+<div class="section-head">
+<div class="eyebrow">Our Teaching Team</div>
+<h2>Expert Faculty</h2>
+<p>Subject-focused educators committed to academic development.</p>
+</div>
 
-    document.body.classList.toggle("dark");
+<div class="grid">
 
-    const dark = document.body.classList.contains("dark");
+<div class="card faculty">
+<div class="avatar">AS</div>
+<h3>Anuj Sir</h3>
+<h4>CEO & Senior Academic Mentor</h4>
+<p>Mathematics, Physics, Hindi, Geography, Economics & Civics.</p>
+</div>
 
-    document.getElementById("themeButton").textContent =
-        dark ? "☀" : "☾";
+<div class="card faculty">
+<div class="avatar">AY</div>
+<h3>Abhishek Yadav Sir</h3>
+<h4>Science & Computer Faculty</h4>
+<p>Chemistry, Biology and Computer Science with a structured approach to conceptual learning.</p>
+</div>
 
-    try {
-        localStorage.setItem("conceptaTheme", dark ? "dark" : "light");
-    } catch (error) {}
+<div class="card faculty">
+<div class="avatar">US</div>
+<h3>Uma Singh Yadav Ma'am</h3>
+<h4>Hindi Language Faculty</h4>
+<p>Focused on grammar, literature, language proficiency and effective expression.</p>
+</div>
 
-}
+<div class="card faculty">
+<div class="avatar">PS</div>
+<h3>Prashant Sahu Sir</h3>
+<h4>English, History & Computer Faculty</h4>
+<p>Developing communication skills, historical understanding and digital literacy.</p>
+</div>
 
-try {
-    if (localStorage.getItem("conceptaTheme") === "dark") {
+<div class="card faculty">
+<div class="avatar">AV</div>
+<h3>Abhishek Verma Sir</h3>
+<h4>Biology Faculty</h4>
+<p>Making biological sciences accessible through clear explanations and academic practice.</p>
+</div>
 
-        document.body.classList.add("dark");
+<div class="card faculty">
+<div class="avatar">VS</div>
+<h3>Vivek Sir</h3>
+<h4>Physics Faculty</h4>
+<p>Focused on physical concepts, numerical problem-solving and analytical understanding.</p>
+</div>
 
-        document.getElementById("themeButton").textContent = "☀";
+</div>
+</div>
+</section>
 
-    }
-} catch (error) {}
+<section class="soft" id="courses">
+<div class="container">
 
+<div class="section-head">
+<div class="eyebrow">Academic Programs</div>
+<h2>Courses We Offer</h2>
+<p>Academic guidance for different stages of education.</p>
+</div>
 
-function toggleMenu() {
+<div class="grid">
 
-    document.getElementById("navigation").classList.toggle("open");
+<div class="card">
+<div class="number">01</div>
+<h3>Primary Education</h3>
+<p>Classes 1–5. Foundation building, school subjects and regular academic practice.</p>
+</div>
 
-}
+<div class="card">
+<div class="number">02</div>
+<h3>Middle School</h3>
+<p>Classes 6–8. Conceptual understanding and strengthening subject knowledge.</p>
+</div>
 
-document.querySelectorAll("nav a").forEach(function(link) {
+<div class="card">
+<div class="number">03</div>
+<h3>Secondary Education</h3>
+<p>Classes 9–10. Board-focused preparation, practice tests and revision.</p>
+</div>
 
-    link.addEventListener("click", function() {
+<div class="card">
+<div class="number">04</div>
+<h3>Senior Secondary</h3>
+<p>Classes 11–12. Subject-focused academic guidance and examination preparation.</p>
+</div>
 
-        document.getElementById("navigation").classList.remove("open");
+<div class="card">
+<div class="number">05</div>
+<h3>Graduation</h3>
+<p>Higher education support. Contact the institute for subject and batch availability.</p>
+</div>
 
-    });
+<div class="card">
+<div class="number">06</div>
+<h3>Competitive Exams</h3>
+<p>Preparation and guidance for selected entrance examinations.</p>
+</div>
 
-});
+</div>
 
+<div class="section-head" style="margin-top:60px">
+<h2>Competitive Examination Programs</h2>
+</div>
 
-document.getElementById("admissionForm").addEventListener("submit", function(event) {
+<div class="grid">
 
-    event.preventDefault();
+<div class="card">
+<h3>B.Sc. Agriculture</h3>
+<p>Agriculture entrance examination preparation.</p>
+</div>
 
-    const student = document.getElementById("student").value;
+<div class="card">
+<h3>B.Sc. Nursing</h3>
+<p>Academic guidance for nursing entrance examinations.</p>
+</div>
 
-    const studentClass = document.getElementById("studentClass").value;
+<div class="card">
+<h3>Paramedical</h3>
+<p>Preparation for selected paramedical entrance programs.</p>
+</div>
 
-    const phone = document.getElementById("phone").value;
+<div class="card">
+<h3>JEECUP</h3>
+<p>UP Polytechnic entrance examination preparation.</p>
+</div>
 
-    const subject = document.getElementById("subject").value;
+<div class="card">
+<h3>UPCATET</h3>
+<p>Uttar Pradesh Combined Agriculture and Technology Entrance Test preparation.</p>
+</div>
 
-    const message = document.getElementById("message").value;
+</div>
+</div>
+</section>
 
-    const text =
-        "Hello Anuj Sir,\n\n" +
-        "I would like to enquire about admission at Concepta Classes.\n\n" +
-        "Student Name: " + student + "\n" +
-        "Class: " + studentClass + "\n" +
-        "Contact Number: " + phone + "\n" +
-        "Subjects: " + (subject || "Not specified") + "\n" +
-        "Message: " + (message || "None") + "\n\n" +
-        "Thank you.";
+<section id="facilities">
+<div class="container">
 
-    window.location.href =
-        "https://wa.me/917525973568?text=" +
-        encodeURIComponent(text);
+<div class="section-head">
+<div class="eyebrow">Learning Experience</div>
+<h2>Facilities & Features</h2>
+</div>
 
-});
+<div class="grid">
 
+<div class="card">
+<div class="number">01</div>
+<h3>Limited Batch Size</h3>
+<p>Maximum 30 students per batch to support individual attention.</p>
+</div>
 
-if ("IntersectionObserver" in window &&
-    !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-
-    const observer = new IntersectionObserver(function(entries) {
-
-        entries.forEach(function(entry) {
-
-            if (!entry.isIntersecting) return;
-
-            const counter = entry.target;
-
-            const target = Number(counter.dataset.target);
-
-            const suffix = counter.dataset.suffix || "";
-
-            const start = performance.now();
-
-            function animate(now) {
-
-                const progress = Math.min((now - start) / 1200, 1);
-
-                counter.textContent =
-                    Math.round(target * progress) + suffix;
-
-                if (progress < 1) {
-                    requestAnimationFrame(animate);
-                }
-
-            }
-
-            requestAnimationFrame(animate);
-
-            observer.unobserve(counter);
-
-        });
-
-    });
-
-    document.querySelectorAll(".counter").forEach(function(counter) {
-
-        observer.observe(counter);
-
-    });
-
-}
-
-</script>
-
-</body>
-</html>
-    
+<div class="card">
+<div class="number">02</div>
+<h3>Regular Tests</h3>
+<p>Up to two tests per wee
